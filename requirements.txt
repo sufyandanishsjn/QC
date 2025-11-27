@@ -1,0 +1,11 @@
+pennylane
+tensorflow
+torch
+torchvision
+qiskit
+qiskit-machine-learning
+scikit-learn
+seaborn
+pandas
+matplotlib
+numpy
